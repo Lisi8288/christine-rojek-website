@@ -1325,8 +1325,8 @@ p.lede {
 .form-highlight p + p { margin-top: 0.6rem; }
 .testimonial-note {
   text-align: center;
-  font-size: 0.85rem;
-  max-width: 640px;
+  font-size: 0.72rem;
+  max-width: 600px;
   margin: 1.8rem auto 0;
   opacity: 0.85;
 }
