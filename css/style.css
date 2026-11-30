@@ -1292,6 +1292,39 @@ p.lede {
   color: var(--brown-deep);
 }
 .seelenmusik-option h3 { font-size: 1.1rem; margin: 0; }
+.seelenmusik-option__price-note {
+  font-size: 0.85rem;
+  color: var(--text-soft);
+  margin-top: -0.4rem;
+}
+.seelenmusik-notice {
+  margin-top: 2.4rem;
+  background: var(--pastel-peach);
+  border-left: 4px solid #e6b94a;
+  border-radius: var(--radius);
+  padding: 1.3rem 1.6rem;
+  max-width: 1104px;
+}
+.seelenmusik-notice p { margin: 0; }
+.seelenmusik-notice p + p { margin-top: 0.6rem; }
+.seelenmusik-notice__price { font-weight: 700; color: var(--brown-deep); }
+.form-highlight {
+  font-weight: 700;
+  color: var(--brown-deep);
+  background: var(--pastel-peach);
+  border-radius: var(--radius);
+  padding: 0.9rem 1.1rem;
+  margin: 0 0 1.2rem;
+}
+.form-highlight p { margin: 0; }
+.form-highlight p + p { margin-top: 0.6rem; }
+.testimonial-note {
+  text-align: center;
+  font-size: 0.85rem;
+  max-width: 640px;
+  margin: 1.8rem auto 0;
+  opacity: 0.85;
+}
 .seelenmusik-option p { color: var(--text-soft); font-size: 0.92rem; margin-bottom: 0.4rem; }
 .seelenmusik-option ul {
   padding-left: 1.1rem;
