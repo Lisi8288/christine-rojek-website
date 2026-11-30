@@ -1131,6 +1131,11 @@ p.lede {
   .section-title--offers {
     text-align: center;
   }
+  .section-title--offers + .lede {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
   .home-offer-flex .soulmusic-wrap {
     order: 1;
     margin-top: 3.5rem;
